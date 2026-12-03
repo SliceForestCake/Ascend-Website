@@ -54,6 +54,7 @@ body {
   border: 2px solid transparent;
   margin-bottom: 20px;
   text-align: center;
+  padding: 0.7em;
 }
 
 .name-input {
